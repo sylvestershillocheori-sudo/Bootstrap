@@ -1,0 +1,107 @@
+
+.card {
+    border: none;
+}
+
+
+.form-label {
+    margin-left: 12px;
+}
+
+.btn-primary {
+    display: block;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 0.1em;
+    margin-bottom: 0.2em;
+    text-align: center;
+}
+
+.login-link,
+.login-link a {
+    font-size: 1.2rem;
+    color: #ccc;
+    font-size: 1.8rem;
+    color: rgb(21, 99, 195);
+    font-size: 1.5rem;
+    font-size: 0.8rem;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+    body {
+        overflow-x: hidden;
+        min-height: 10vh;
+        position: relative;
+    }
+
+    .col-12 {
+        min-height: 100vh;
+        position: relative;
+        padding-top: 10px;
+    }
+
+    h2,
+    .card-title {
+        font-size: 1.5em;
+    }
+
+    form {
+        width: 100%;
+        padding-bottom: 15px;
+    }
+
+    .form-control {
+        height: 44px;
+        padding: 10px;
+    }
+
+    .login-link {
+        position: absolute;
+
+        left: 0;
+        right: 0;
+        bottom: 20px;
+
+        margin: 0;
+
+        text-align: center;
+
+        font-size: 14px;
+    }
+
+    .login-link a {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 700px) {
+    .col-12 {
+        min-height: 100vh;
+        position: relative;
+        padding-top: 5px;
+    }
+
+    .login-link {
+        position: absolute;
+
+        left: 0;
+        right: 0;
+        bottom: 20px;
+
+        margin: 0;
+
+        text-align: center;
+
+        font-size: 14px;
+    }
+
+    .login-link a {
+        font-size: 14px;
+    }
+}

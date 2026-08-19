@@ -1,0 +1,182 @@
+        * {
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        html,
+        body {
+            width: 100%;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        body {
+            overflow-x: hidden;
+        }
+
+        .card {
+            border: none;
+            margin-left: 30px;
+        }
+
+        .btn-primary {
+            display: block;
+            margin: 0 auto;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        .login-link {
+            text-align: center;
+            margin-top: 0.1em;
+            margin-bottom: 0.2em;
+            text-align: center;
+        }
+
+        .sign_up-link,
+        .sign_up-link a {
+            font-size: 1.2rem;
+            color: #ccc;
+            font-size: 1.8rem;
+            color: rgb(21, 99, 195);
+            min-font-size: 1.5rem;
+            font-size: 0.8rem;
+            text-align: center;
+        }
+
+
+        .col-6.offset-3 {
+            width: 100%;
+            margin-left: 0;
+        }
+
+
+        .card-body {
+            width: min(700px, 90%);
+            margin: 0 auto;
+        }
+
+
+        .col-10.offset-1 {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+
+        .password {
+            display: block;
+            text-align: right;
+            margin-top: -27px;
+            color: #007bff;
+        }
+
+        .svg {
+
+            display: flex;
+            justify-content: flex-start;
+
+            width: 100%;
+
+            margin: 10px;
+            text-decoration: none;
+        }
+
+
+
+        /* ================= SMALL SCREENS  RESPONSIVE ================= */
+        @media (max-width: 768px) {
+            body {
+                overflow-x: hidden;
+                min-height: 10vh;
+                position: relative;
+            }
+
+            .col-12 {
+                min-height: 100vh;
+                position: relative;
+                padding-top: 10px;
+                padding-bottom: 20px;
+            }
+
+            h2,
+            .card-title {
+                font-size: 1.5em;
+            }
+
+            .password {
+                justify-content: flex-end;
+                align-items: end;
+            }
+
+            .svg {
+
+                display: flex;
+                justify-content: flex-start;
+
+                width: 100%;
+
+                margin: 0;
+                text-decoration: none;
+            }
+
+
+            .form-control {
+                height: 44px;
+            }
+
+            .sign_up-link {
+                position: absolute;
+
+                left: 0;
+                right: 0;
+                bottom: 20px;
+
+                margin: 0;
+
+                text-align: center;
+
+                font-size: 14px;
+            }
+
+            .sign_up-link a {
+                font-size: 14px;
+            }
+        }
+
+        @media (min-width: 700px) {
+            body {
+                overflow-x: hidden;
+                min-height: 10vh;
+                position: relative;
+            }
+
+            .col-12 {
+                min-height: 100vh;
+                position: relative;
+                padding-top: 5px;
+            }
+
+            .sign_up-link {
+                position: absolute;
+
+                left: 0;
+                right: 0;
+                bottom: 20px;
+
+                margin: 0;
+
+                text-align: center;
+
+                font-size: 14px;
+            }
+
+            .sign_up-link a {
+                font-size: 14px;
+            }
+        }

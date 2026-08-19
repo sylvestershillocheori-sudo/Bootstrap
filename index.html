@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<style>
+    body {
+        background-color: #0b0b0d;
+    }
+
+    img {
+        border-radius: 7px;
+    }
+
+    .card-body {
+        padding: 0.7rem 1rem;
+    }
+
+    .btn {
+        padding-top: 6px;
+        padding-bottom: 6px;
+
+    }
+
+    .btn a {
+        text-decoration: none;
+        color: white;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+</style>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Buzz Playlist</title>
+    <link href="/assets/styles/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"> Buzz Playlist</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="/assets/page/blog.html">Blog</a>
+                        </li>
+                        <li clxass="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Account
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="/assets/page/sign-up.html">Sign up</a></li>
+                                <li><a class="dropdown-item" href="/assets/page/log-in.html">Login</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="col-6 offset-3">
+
+        </div>
+
+        <div class="d-flex justify-content-center mt-2 width: 29rem bg-dark">
+            <div class="card" style="width: 18rem;">
+                <div class="card text-center custom-card">
+                    <img src="assets/img/hero-section-image.jpeg" alt="music">
+                    <div class="card-body    text-center">
+                        <h5 class="card-title"> Create playlists <br> with friends</h5>
+                        <p class="card-text border: 2px solid #333; background-color: #1e1e1e;">Collaborate with friends
+                            to
+                            build the perfect playlist. Add songs, vote on tracks, compete for the ultimate music mix..
+                        </p>
+                    </div>
+                    <div class="d-flex flex-column align-items-center gap==">
+                        <button type="submit" class="btn btn-primary shadow-primary w-75"><a
+                                href="/assets/page/sign-up.html">Sign
+                                up</a></button>
+                        <button type="submit" class="btn btn-primary w-75 mt-1"><a
+                                href="/assets/page/log-in.html">Login</a></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="/assets/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+
+</html>
